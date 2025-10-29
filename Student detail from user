@@ -1,0 +1,19 @@
+import pandas as pd
+d = {"Name":[],"ID":[],"CurrentScore":[]}
+while True:
+  i=int(input("enter 1 to input student detail & enter 2 to exit"))
+  if i==1:
+    Name = input("enter your Name: ")
+    ID = int(input("enter your ID: "))
+    current_score = int(input("enter your current scores: "))
+    d["Name"].append(Name)
+    d["ID"].append(ID)
+    d["CurrentScore"].append(current_score)
+    print ("Details Taken")
+  elif i==2:
+    df = pd.DataFrame(d)
+    print(df)
+    print ("Exiting the loop")
+    break
+  else:
+    print ("Invalid Input")
